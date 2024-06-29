@@ -13,4 +13,4 @@
 * [React Router Dom](https://www.npmjs.com/package/react-router-dom)
 * [React Share](https://www.npmjs.com/package/react-share)
 
-## Components
+## [Components](https://github.com/Vikalp-Social/mystodon/wiki/Components)
