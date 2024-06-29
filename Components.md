@@ -159,7 +159,11 @@ The user who posted the status is tagged first, followed by all the other mentio
 * _isBoosted_ - stores whether the status is boosted/reposted by the current user or not
 
 **Functions**
-
+* `handleClick()` - navigate to the StatusPage Route of the status that was clicked on, redirects to the original status if clicked status was a reply
+* `handleUserClick()` - navigate to the Profile Route of the user when the username on the status is clicked
+* `handleFavourite()` - uses the mastodon API to [favourite](https://docs.joinmastodon.org/methods/statuses/#favourite)/[unfavourite](https://docs.joinmastodon.org/methods/statuses/#unfavourite) the status
+* `handleBoost()` - uses the mastodon API to [boost](https://docs.joinmastodon.org/methods/statuses/#boost)/[undo boost](https://docs.joinmastodon.org/methods/statuses/#unreblog) of the status
+* `formatData()` - format the number of likes/comments/reblogs based on their quantity
 
 ***
 # UsernameEmoji
