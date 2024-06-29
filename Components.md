@@ -130,18 +130,61 @@ The user who posted the status is tagged first, followed by all the other mentio
 
 ***
 # Sidebar
-**Props** 
 **States**
+* _message_ - stores the text of the status to be posted
+
 **Functions**
+* `handleSubmit()` - [upload media](https://docs.joinmastodon.org/methods/media/#v2) attached to the post to Mastodon using the mastodon API
+* `postStatus()` - [post the status](https://docs.joinmastodon.org/methods/statuses/#create) to Mastodon using the mastodon API
 
 ***
 # Status
 **Props** 
+* _instance_ - the instance that the status is from
+* _reblogged_ - whether the status is a reblog or not
+* _post_ - data of the status/the status that was reblogged
+* _postedBy_ - account of the user who posted the status
+* _isUserProfile_ - if the Status Component is being rendered in the Profile Route
+* _mentions_ - usernames of all the users mentioned in the status 
+* _delete_ - function that handles the [deleting a status](https://docs.joinmastodon.org/methods/statuses/#delete) using the mastodon API
+* _reply_ - whether the status is a reply
+* _thread_ - whether the status is part of a thread
+
 **States**
+* _isEditing_ - show/hide the EditStatus Component 
+* _Replying_ - show/hide the Reply Component
+* _share_ - show/hide the ShareModal Component
+* _text_ - stores the content of the status
+* _isFavourited_ - stores whether the status is liked by the current user or not
+* _isBoosted_ - stores whether the status is boosted/reposted by the current user or not
+
 **Functions**
+
 
 ***
 # UsernameEmoji
-**Props** 
+**Props (passed from Status/SearchAccount/Profile Route Components)**
+* _name_ - username of the user
+* _emojis_ - custom emojis present in the user's name or bio
+ 
 **States**
+* _name_ - stores the username of the user
+* _emojis_ - stores an array of identified emojis present in the user's name or bio
+
 **Functions**
+* `emojis()` - identifies the emojis present in the username and appends them to the emojis array. All custom emojis are displayed in the `:shortcode:` format. We find for such instances and remove them from the username. The emojis are later added to the end of the username when the component is rendered.
+```
+function emoji(str){
+	if(props.emojis && props.emojis.length){
+		var t = str
+		//search for emojis in the username and replace them with blank
+		props.emojis.map(emoji => {
+			if(t.search(emoji.shortcode)){
+				t = t.replace(`:${emoji.shortcode}:`, "")
+			        setName(t)
+				setEmojis(prev => [...prev, emoji.url])
+			}
+		})
+	}
+}
+```
