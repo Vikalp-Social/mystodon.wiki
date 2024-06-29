@@ -14,13 +14,36 @@
 * [React Share](https://www.npmjs.com/package/react-share)
 
 ## [Components](https://github.com/Vikalp-Social/mystodon/wiki/Components)
-
-## API
+* EditProfile
+* EditStatus
+* Headbar
+* LoginPage
+* MediaDisplay
+* MiniStatus
+* Navbar
+* Reply
+* SearchAccount
+* SearchTag
+* ShareModal
+* Sidebar
+* Status
+* UsernameEmoji
 
 ## Context
+* ErrorContext
+* UserContext
 
 ## Custom Hooks
+* useLocalStorage
 
 ## Routes
+* Home
+* Login
+* Profile
+* Search
+* StatusPage
+* TagPage
+* ThemeSwitchPage
 
 ## Theme
+* ThemePicker
