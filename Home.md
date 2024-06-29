@@ -29,14 +29,14 @@
 * Status
 * UsernameEmoji
 
-## Context
+## [Context](https://github.com/Vikalp-Social/mystodon/wiki/Context)
 * ErrorContext
 * UserContext
 
-## Custom Hooks
+## [Hooks](https://github.com/Vikalp-Social/mystodon/wiki/Hooks)
 * useLocalStorage
 
-## Routes
+## [Routes](https://github.com/Vikalp-Social/mystodon/wiki/Routes)
 * Home
 * Login
 * Profile
@@ -45,5 +45,5 @@
 * TagPage
 * ThemeSwitchPage
 
-## Theme
+## [Theme](https://github.com/Vikalp-Social/mystodon/wiki/Theme)
 * ThemePicker
