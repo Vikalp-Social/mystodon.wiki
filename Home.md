@@ -1,6 +1,13 @@
 # Overview
 
 ## About the Project
+Vikalp in various Indian languages means "Choice"
+
+We want people to have choice over what they consume on social media and how they consume it.
+
+That's what Vikalp.Social aims to achieve, giving lots of choices to people.
+
+We're work in progress.
 
 ## Libraries used
 * [Axios](https://www.npmjs.com/package/axios)
